@@ -1,9 +1,9 @@
 {
   "project": "LunarEC",
   "version": "0.1.0",
-  "last_updated": "2026-12-20 20:03:04",
+  "last_updated": "2026-12-21 00:07:27",
   "timezone": "Asia/Almaty (UTC+5)",
-  "week": 51,
+  "week": 52,
   "stack": {
     "typescript": "Next.js 15 — UI & Web Client",
     "rust": "Stock Engine — FIFO/LIFO, BOM, Warehouse",
